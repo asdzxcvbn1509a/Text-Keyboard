@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typewriter Effect - Text Keyboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="content">
+        <h1 class="title">Typewriter Effect</h1>
+        <p class="text" id="text"></p>
+      </div>
+
+      <div class="controls">
+        <div class="control-group">
+          <label for="speed">Speed</label>
+          <div class="input-wrapper">
+            <input
+              type="range"
+              id="speed"
+              value="1"
+              min="1"
+              max="5"
+              step="1"
+              aria-label="Typing speed control"
+            />
+            <span class="speed-value" id="speedValue">1x</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
